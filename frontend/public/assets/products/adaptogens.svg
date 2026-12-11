@@ -1,0 +1,83 @@
+<svg width="600" height="750" viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="adaptBottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3d1a5c;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#581c87;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7e22ce;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="adaptCapGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#faf5ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f3e8ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e9d5ff;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="adaptLiquidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c084fc;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#581c87;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="adaptHighlight" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+    <filter id="adaptShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="15" flood-color="#3d1a5c" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="300" cy="720" rx="120" ry="15" fill="#3d1a5c" opacity="0.15" filter="blur(20)"/>
+
+  <!-- Bottle -->
+  <g filter="url(#adaptShadow)">
+    <!-- Main bottle body -->
+    <path d="M200 150 L200 580 Q200 620 230 620 L370 620 Q400 620 400 580 L400 150 Q400 120 370 120 L230 120 Q200 120 200 150 Z" fill="url(#adaptBottleGradient)"/>
+
+    <!-- Bottle highlight -->
+    <path d="M220 150 L220 560 Q220 590 250 590 L350 590 Q380 590 380 560 L380 150" fill="url(#adaptHighlight)"/>
+
+    <!-- Neck -->
+    <path d="M260 120 L260 60 Q260 30 290 30 L310 30 Q340 30 340 60 L340 120" fill="url(#adaptBottleGradient)"/>
+    <path d="M280 60 L280 30 Q280 15 295 15 L305 15 Q320 15 320 30 L320 60" fill="url(#adaptHighlight)"/>
+
+    <!-- Cap -->
+    <path d="M250 60 L250 30 Q250 15 265 15 L335 15 Q350 15 350 30 L350 60" fill="url(#adaptCapGradient)"/>
+    <ellipse cx="300" cy="30" rx="50" ry="8" fill="url(#adaptCapGradient)"/>
+
+    <!-- Liquid -->
+    <path d="M215 560 L215 320 Q215 300 235 300 L365 300 Q385 300 385 320 L385 560 Q385 590 355 590 L245 590 Q215 590 215 560 Z" fill="url(#adaptLiquidGradient)" opacity="0.85"/>
+
+    <!-- Label area -->
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="#faf5ff" opacity="0.95"/>
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="8,4"/>
+
+    <!-- Adaptogen herbs on label -->
+    <g fill="#c084fc" opacity="0.8">
+      <!-- Ashwagandha leaf -->
+      <path d="M260 280 Q240 260 230 300 Q250 320 260 310 Q270 320 290 300 Q270 260 260 280 Z" transform="rotate(-5 260 295)"/>
+      <path d="M260 315 L260 340" stroke="#9333ea" stroke-width="2" fill="none"/>
+
+      <!-- Rhodiola -->
+      <path d="M340 280 Q320 260 310 300 Q330 320 340 310 Q350 320 370 300 Q350 260 340 280 Z" transform="rotate(5 340 295)"/>
+      <path d="M340 315 L340 340" stroke="#9333ea" stroke-width="2" fill="none"/>
+
+      <!-- Small herbs around -->
+      <path d="M170 300 Q150 280 140 320 Q160 340 170 330 Q180 340 190 320 Q180 280 170 300 Z" transform="rotate(-15 170 310)" opacity="0.5"/>
+      <path d="M430 300 Q450 280 460 320 Q440 340 430 330 Q420 340 410 320 Q420 280 430 300 Z" transform="rotate(15 430 310)" opacity="0.5"/>
+    </g>
+
+    <!-- Botanical elements -->
+    <g fill="#9333ea" opacity="0.6">
+      <circle cx="220" cy="450" r="15"/>
+      <circle cx="380" cy="460" r="12"/>
+      <circle cx="230" cy="520" r="10"/>
+      <circle cx="370" cy="530" r="8"/>
+    </g>
+
+    <!-- Sparkle effects -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="240" cy="180" r="3"/>
+      <circle cx="360" cy="180" r="2"/>
+      <circle cx="230" cy="380" r="2.5"/>
+      <circle cx="370" cy="380" r="2"/>
+    </g>
+  </g>
+</svg>

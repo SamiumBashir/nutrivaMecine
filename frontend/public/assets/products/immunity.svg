@@ -1,0 +1,64 @@
+<svg width="600" height="750" viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="immBottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7f1d1d;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#991b1b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="immCapGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#fef2f2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fee2e2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fecaca;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="immLiquidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f87171;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="immHighlight" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+    <filter id="immShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="15" flood-color="#7f1d1d" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="720" rx="120" ry="15" fill="#7f1d1d" opacity="0.15" filter="blur(20)"/>
+
+  <g filter="url(#immShadow)">
+    <path d="M200 150 L200 580 Q200 620 230 620 L370 620 Q400 620 400 580 L400 150 Q400 120 370 120 L230 120 Q200 120 200 150 Z" fill="url(#immBottleGradient)"/>
+    <path d="M220 150 L220 560 Q220 590 250 590 L350 590 Q380 590 380 560 L380 150" fill="url(#immHighlight)"/>
+    <path d="M260 120 L260 60 Q260 30 290 30 L310 30 Q340 30 340 60 L340 120" fill="url(#immBottleGradient)"/>
+    <path d="M280 60 L280 30 Q280 15 295 15 L305 15 Q320 15 320 30 L320 60" fill="url(#immHighlight)"/>
+    <path d="M250 60 L250 30 Q250 15 265 15 L335 15 Q350 15 350 30 L350 60" fill="url(#immCapGradient)"/>
+    <ellipse cx="300" cy="30" rx="50" ry="8" fill="url(#immCapGradient)"/>
+    <path d="M215 560 L215 300 Q215 280 235 280 L365 280 Q385 280 385 300 L385 560 Q385 590 355 590 L245 590 Q215 590 215 560 Z" fill="url(#immLiquidGradient)" opacity="0.85"/>
+
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="#fef2f2" opacity="0.95"/>
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="8,4"/>
+
+    <!-- Shield icon -->
+    <g fill="#ef4444" opacity="0.9">
+      <path d="M300 280 L260 320 L260 420 Q260 440 280 450 L300 460 L320 450 Q340 440 340 420 L340 320 Z" transform="translate(0 -20) scale(1.2)"/>
+      <path d="M300 310 L275 340 L275 405 Q275 420 290 428 L300 435 L310 428 Q325 420 325 405 L325 340 Z" fill="#f87171" opacity="0.8"/>
+    </g>
+
+    <!-- Elderberries -->
+    <g fill="#7f1d1d" opacity="0.7">
+      <circle cx="240" cy="480" r="10"/>
+      <circle cx="255" cy="470" r="8"/>
+      <circle cx="230" cy="465" r="9"/>
+      <circle cx="360" cy="480" r="10"/>
+      <circle cx="345" cy="470" r="8"/>
+      <circle cx="370" cy="465" r="9"/>
+    </g>
+
+    <!-- Sparkle effects -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="240" cy="180" r="3"/>
+      <circle cx="360" cy="180" r="2"/>
+      <circle cx="230" cy="350" r="2.5"/>
+      <circle cx="370" cy="350" r="2"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg width="600" height="750" viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="omegaBottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c4a6e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0e7490;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0369a1;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="omegaCapGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f0f9ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e0f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#bae6fd;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="omegaLiquidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#22d3ee;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#0e7490;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="omegaHighlight" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+    <filter id="omegaShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="15" flood-color="#0c4a6e" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Shadow -->
+  <ellipse cx="300" cy="720" rx="120" ry="15" fill="#0c4a6e" opacity="0.15" filter="blur(20)"/>
+
+  <!-- Bottle -->
+  <g filter="url(#omegaShadow)">
+    <!-- Main bottle body -->
+    <path d="M200 150 L200 580 Q200 620 230 620 L370 620 Q400 620 400 580 L400 150 Q400 120 370 120 L230 120 Q200 120 200 150 Z" fill="url(#omegaBottleGradient)"/>
+
+    <!-- Bottle highlight -->
+    <path d="M220 150 L220 560 Q220 590 250 590 L350 590 Q380 590 380 560 L380 150" fill="url(#omegaHighlight)"/>
+
+    <!-- Neck -->
+    <path d="M260 120 L260 60 Q260 30 290 30 L310 30 Q340 30 340 60 L340 120" fill="url(#omegaBottleGradient)"/>
+    <path d="M280 60 L280 30 Q280 15 295 15 L305 15 Q320 15 320 30 L320 60" fill="url(#omegaHighlight)"/>
+
+    <!-- Cap -->
+    <path d="M250 60 L250 30 Q250 15 265 15 L335 15 Q350 15 350 30 L350 60" fill="url(#omegaCapGradient)"/>
+    <ellipse cx="300" cy="30" rx="50" ry="8" fill="url(#omegaCapGradient)"/>
+
+    <!-- Liquid -->
+    <path d="M215 560 L215 300 Q215 280 235 280 L365 280 Q385 280 385 300 L385 560 Q385 590 355 590 L245 590 Q215 590 215 560 Z" fill="url(#omegaLiquidGradient)" opacity="0.85"/>
+
+    <!-- Label area -->
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="#f0f9ff" opacity="0.95"/>
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="none" stroke="#06b6d4" stroke-width="2" stroke-dasharray="8,4"/>
+
+    <!-- Wave decoration on label -->
+    <path d="M240 290 Q270 270 300 290 T360 290" stroke="#06b6d4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M240 320 Q270 300 300 320 T360 320" stroke="#0891b2" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M240 350 Q270 330 300 350 T360 350" stroke="#06b6d4" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Omega symbol -->
+    <text x="300" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="60" fill="#06b6d4" opacity="0.9">Ω</text>
+
+    <!-- Algae elements -->
+    <g fill="#06b6d4" opacity="0.6">
+      <path d="M170 300 Q150 280 140 320 Q160 340 170 330 Q180 340 190 320 Q180 280 170 300 Z" transform="rotate(-15 170 310)"/>
+      <path d="M430 300 Q450 280 460 320 Q440 340 430 330 Q420 340 410 320 Q420 280 430 300 Z" transform="rotate(15 430 310)"/>
+    </g>
+
+    <!-- Bubbles -->
+    <g fill="#ffffff" opacity="0.6">
+      <circle cx="270" cy="400" r="8"/>
+      <circle cx="330" cy="380" r="5"/>
+      <circle cx="260" cy="450" r="4"/>
+      <circle cx="340" cy="440" r="6"/>
+      <circle cx="280" cy="500" r="3"/>
+      <circle cx="320" cy="510" r="5"/>
+    </g>
+
+    <!-- Sparkle effects -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="240" cy="180" r="3"/>
+      <circle cx="360" cy="180" r="2"/>
+      <circle cx="230" cy="350" r="2.5"/>
+      <circle cx="370" cy="350" r="2"/>
+    </g>
+  </g>
+</svg>

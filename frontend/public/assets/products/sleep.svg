@@ -1,0 +1,76 @@
+<svg width="600" height="750" viewBox="0 0 600 750" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sleepBottleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1b4b;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#312e81;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3730a3;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sleepCapGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f0f0ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#e0e0ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c7d2fe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sleepLiquidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#a5b4fc;stop-opacity:0.9" />
+      <stop offset="100%" style="stop-color:#312e81;stop-opacity:0.9" />
+    </linearGradient>
+    <radialGradient id="sleepHighlight" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+    </radialGradient>
+    <filter id="sleepShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="15" flood-color="#1e1b4b" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="300" cy="720" rx="120" ry="15" fill="#1e1b4b" opacity="0.15" filter="blur(20)"/>
+
+  <g filter="url(#sleepShadow)">
+    <path d="M200 150 L200 580 Q200 620 230 620 L370 620 Q400 620 400 580 L400 150 Q400 120 370 120 L230 120 Q200 120 200 150 Z" fill="url(#sleepBottleGradient)"/>
+    <path d="M220 150 L220 560 Q220 590 250 590 L350 590 Q380 590 380 560 L380 150" fill="url(#sleepHighlight)"/>
+    <path d="M260 120 L260 60 Q260 30 290 30 L310 30 Q340 30 340 60 L340 120" fill="url(#sleepBottleGradient)"/>
+    <path d="M280 60 L280 30 Q280 15 295 15 L305 15 Q320 15 320 30 L320 60" fill="url(#sleepHighlight)"/>
+    <path d="M250 60 L250 30 Q250 15 265 15 L335 15 Q350 15 350 30 L350 60" fill="url(#sleepCapGradient)"/>
+    <ellipse cx="300" cy="30" rx="50" ry="8" fill="url(#sleepCapGradient)"/>
+    <path d="M215 560 L215 330 Q215 310 235 310 L365 310 Q385 310 385 330 L385 560 Q385 590 355 590 L245 590 Q215 590 215 560 Z" fill="url(#sleepLiquidGradient)" opacity="0.85"/>
+
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="#f0f0ff" opacity="0.95"/>
+    <rect x="220" y="200" width="160" height="220" rx="12" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="8,4"/>
+
+    <!-- Moon icon -->
+    <g fill="#818cf8" opacity="0.9">
+      <path d="M300 280 A80 80 0 1 0 460 280 A60 60 0 1 1 300 280" transform="translate(-80, 0) scale(0.8)"/>
+      <circle cx="300" cy="280" r="20" fill="#eef2ff"/>
+    </g>
+
+    <!-- Stars -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="240" cy="280" r="3"/>
+      <circle cx="360" cy="280" r="2"/>
+      <circle cx="260" cy="320" r="1.5"/>
+      <circle cx="340" cy="320" r="2.5"/>
+      <circle cx="250" cy="240" r="2"/>
+      <circle cx="350" cy="240" r="1.5"/>
+    </g>
+
+    <!-- Chamomile flowers -->
+    <g fill="#a5b4fc" opacity="0.6">
+      <circle cx="220" cy="480" r="12"/>
+      <circle cx="205" cy="465" r="8"/>
+      <circle cx="235" cy="465" r="8"/>
+      <circle cx="220" cy="450" r="8"/>
+      <circle cx="380" cy="480" r="12"/>
+      <circle cx="365" cy="465" r="8"/>
+      <circle cx="395" cy="465" r="8"/>
+      <circle cx="380" cy="450" r="8"/>
+    </g>
+
+    <!-- Sparkle effects -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="240" cy="180" r="3"/>
+      <circle cx="360" cy="180" r="2"/>
+      <circle cx="230" cy="350" r="2.5"/>
+      <circle cx="370" cy="350" r="2"/>
+    </g>
+  </g>
+</svg>
